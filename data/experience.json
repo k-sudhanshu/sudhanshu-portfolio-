@@ -1,0 +1,38 @@
+[
+  {
+    "id": "paytm",
+    "company": "Paytm",
+    "role": "Associate Software Engineer",
+    "period": "Nov 2025 – Present",
+    "location": "Noida, India",
+    "problem": "Fanzone needed to handle 7L+ concurrent users during live FIFA matches with real-time leaderboard updates and score feeds.",
+    "solution": "Built async FastAPI endpoints with Redis leaderboard caching and third-party WebSocket integration for real-time scores.",
+    "impact": "7L+ concurrent users · Redis cut DB load ~60% at peak",
+    "techStack": ["FastAPI", "Redis", "PostgreSQL", "WebSockets", "AWS"],
+    "engineeringDecisions": [
+      "FastAPI async over Flask — non-blocking I/O under concurrent load",
+      "Redis sorted sets for leaderboard — O(log N) vs DB queries",
+      "WebSocket over polling — 10× lower latency for live scores"
+    ],
+    "architecture": "paytm-fanzone",
+    "color": "#00FF87"
+  },
+  {
+    "id": "samsung",
+    "company": "Samsung R&D",
+    "role": "Backend Developer Intern",
+    "period": "Feb 2025 – May 2025",
+    "location": "Noida, India",
+    "problem": "Smart Monitoring System needed real-time alarm streaming for Samsung TV Plus with filtered dashboards.",
+    "solution": "Flask REST APIs + AWS SQS queuing + Redis cache + WebSocket Pub/Sub pipeline.",
+    "impact": "Real-time alarm delivery · Pagination + multi-filter support added",
+    "techStack": ["Flask", "AWS SQS", "Redis", "PostgreSQL (RDS)", "WebSockets"],
+    "engineeringDecisions": [
+      "SQS for event queuing — decouples alarm producers from consumers",
+      "WebSocket Pub/Sub over polling — live stream vs periodic fetch",
+      "Redis cache layer to reduce RDS read pressure at peak alarm events"
+    ],
+    "architecture": "samsung-monitoring",
+    "color": "#7B7BFF"
+  }
+]

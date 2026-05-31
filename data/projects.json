@@ -1,0 +1,34 @@
+[
+  {
+    "id": "smartcart",
+    "title": "SmartCart",
+    "version": "v1.0",
+    "tagline": "Full-stack eCommerce platform",
+    "description": "Production-grade eCommerce with cart management, JWT auth, product CRUD, and order flows. Built with Flask backend and React frontend.",
+    "techStack": ["Flask", "MySQL", "React", "JWT", "REST APIs"],
+    "github": "https://github.com/k-sudhanshu/eCommerce_App-",
+    "demo": null,
+    "highlights": [
+      "JWT-based auth with refresh tokens",
+      "Cart persistence across sessions",
+      "Role-based admin dashboard",
+      "Optimized SQL queries with indexing"
+    ]
+  },
+  {
+    "id": "sorting-visualizer",
+    "title": "Sorting Visualizer",
+    "version": "v1.0",
+    "tagline": "Algorithm visualization engine",
+    "description": "Interactive real-time visualization of sorting algorithms with adjustable speed controls and step-by-step execution.",
+    "techStack": ["JavaScript", "HTML", "CSS", "Algorithms"],
+    "github": "https://github.com/k-sudhanshu",
+    "demo": "https://k-sudhanshu.github.io/Project-SORTING-VISUALIZER/",
+    "highlights": [
+      "Bubble, merge, quick, heap sort",
+      "Real-time bar animations",
+      "Adjustable speed & array size",
+      "Step-through mode"
+    ]
+  }
+]

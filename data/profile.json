@@ -1,0 +1,18 @@
+{
+  "name": "Sudhanshu Kumar",
+  "title": "Associate Software Engineer",
+  "specializations": ["Backend Engineering", "Distributed Systems", "Real-time Systems"],
+  "bio": "Building scalable backend systems and real-time applications.",
+  "photo": "/sudhanshu.jpg",
+  "resume": "/resume.pdf",
+  "email": "kumarsudhanshu596@gmail.com",
+  "location": "Noida, India",
+  "available": true,
+  "links": {
+    "github": "https://github.com/k-sudhanshu",
+    "linkedin": "https://linkedin.com/in/sudhanshu3010",
+    "leetcode": "https://leetcode.com/kumarsudhanshu596/",
+    "codechef": "https://www.codechef.com/users/sudhanshu3010",
+    "hackerrank": "https://www.hackerrank.com/profile/kumarsudhanshu51"
+  }
+}

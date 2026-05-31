@@ -1,0 +1,38 @@
+{
+  "paytm-fanzone": {
+    "nodes": [
+      { "id": "req",   "label": "User Prediction",     "layer": "ingestion",   "x": 0,   "y": 0 },
+      { "id": "ws",    "label": "WebSocket Feed",       "layer": "ingestion",   "x": 0,   "y": 1 },
+      { "id": "api",   "label": "FastAPI (Async)",      "layer": "processing",  "x": 1,   "y": 0 },
+      { "id": "redis", "label": "Redis Leaderboard",    "layer": "caching",     "x": 2,   "y": 0 },
+      { "id": "db",    "label": "PostgreSQL",           "layer": "persistence", "x": 2,   "y": 1 },
+      { "id": "out",   "label": "Real-time Update",     "layer": "delivery",    "x": 3,   "y": 0 }
+    ],
+    "edges": [
+      { "from": "req",   "to": "api",   "animated": true },
+      { "from": "ws",    "to": "api",   "animated": true },
+      { "from": "api",   "to": "redis", "animated": false },
+      { "from": "api",   "to": "db",    "animated": false },
+      { "from": "redis", "to": "out",   "animated": true }
+    ]
+  },
+  "samsung-monitoring": {
+    "nodes": [
+      { "id": "alarm",  "label": "Alarm Event",        "layer": "ingestion",   "x": 0, "y": 0 },
+      { "id": "sqs",    "label": "AWS SQS",             "layer": "queuing",     "x": 1, "y": 0 },
+      { "id": "svc",    "label": "Consumer Service",    "layer": "processing",  "x": 2, "y": 0 },
+      { "id": "cache",  "label": "Redis Cache",         "layer": "caching",     "x": 3, "y": 0 },
+      { "id": "rds",    "label": "RDS / SQL",           "layer": "persistence", "x": 3, "y": 1 },
+      { "id": "pubsub", "label": "WebSocket Pub/Sub",   "layer": "delivery",    "x": 4, "y": 0 },
+      { "id": "dash",   "label": "Dashboard (React)",   "layer": "delivery",    "x": 5, "y": 0 }
+    ],
+    "edges": [
+      { "from": "alarm",  "to": "sqs",    "animated": true },
+      { "from": "sqs",    "to": "svc",    "animated": false },
+      { "from": "svc",    "to": "cache",  "animated": false },
+      { "from": "svc",    "to": "rds",    "animated": false },
+      { "from": "cache",  "to": "pubsub", "animated": true },
+      { "from": "pubsub", "to": "dash",   "animated": true }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+%------------------------
+% Next-Gen ATS Resume — Sudhanshu Kumar
+%------------------------
+\documentclass[a4paper,10.5pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[colorlinks=true, urlcolor=black, linkcolor=black]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-.55in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{rm}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Define accent color — dark navy, ATS safe (not too colorful)
+\definecolor{accent}{RGB}{30,50,90}
+\definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{rulecol}{RGB}{30,50,90}
+
+% Section formatting — left accent bar style
+\titleformat{\section}{
+  \vspace{-6pt}\color{accent}\scshape\raggedright\large\bfseries
+}{}{0em}{}[{\color{rulecol}\titlerule[1.2pt]}\vspace{-4pt}]
+
+% Clickable icon — black filled box
+\newcommand{\lnk}[1]{%
+  \textsuperscript{\protect\href{#1}{%
+    \tikz[baseline=-0.8ex]\node[draw=accent, fill=accent, rounded corners=1pt,
+    inner sep=1.2pt]{\tiny\textcolor{white}{\faCode}};%
+  }}%
+}
+% Certificate/achievement link
+\newcommand{\clnk}[1]{%
+  \textsuperscript{\protect\href{#1}{%
+    \tikz[baseline=-0.8ex]\node[draw=accent, fill=accent, rounded corners=1pt,
+    inner sep=1.2pt]{\tiny\textcolor{white}{\faLink}};%
+  }}%
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{\color{accent}#1} & \small#2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in,topsep=1pt,itemsep=-1pt,label={\small\textcolor{accent}{$\bullet$}}]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-3pt}}
+
+%---------- DOCUMENT ----------
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+  {\Huge\bfseries\color{accent} Sudhanshu Kumar}\\[5pt]
+  \small
+  \faEnvelope~\href{mailto:kumarsudhanshu596@gmail.com}{kumarsudhanshu596@gmail.com}~~
+  \faPhone~+91-9117961839~~
+  \faGithub~\href{https://github.com/k-sudhanshu}{github.com/k-sudhanshu}~~
+  \faLinkedin~\href{https://www.linkedin.com/in/sudhanshu3010/}{linkedin.com/in/sudhanshu3010}
+\end{center}
+
+\vspace{-4pt}
+
+%-----------SKILLS-----------------
+\section{Technical Skills}
+\vspace{3pt}
+\begin{tabular*}{\textwidth}{@{}p{3.2cm} p{13.5cm}@{}}
+  \textbf{Languages}     & C++, C, Python, SQL \\[2pt]
+  \textbf{Backend}       & FastAPI, Flask, REST APIs, WebSockets, JWT Auth \\[2pt]
+  \textbf{Database}      & PostgreSQL, MySQL, Redis (Caching \& Pub/Sub) \\[2pt]
+  \textbf{Cloud \& DevOps} & AWS (EC2, S3, SQS, RDS), Docker, Git, Postman, JMeter \\[2pt]
+  \textbf{AI Tools}      & ChatGPT, Claude AI, Cursor, Gemini \\
+\end{tabular*}
+
+\vspace{-2pt}
+
+%-----------EXPERIENCE-----------------
+\section{Work Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading{Paytm}{Nov 2025 -- Present}
+    {Associate Software Engineer}{Noida, India}
+    \resumeItemListStart
+      \item Backend engineer on \textbf{Fanzone} — a live FIFA match prediction platform with \textbf{7 lakh+ concurrent users}, processing real-time predictions and distributing monetary rewards.
+      \item Developed \textbf{FastAPI} async REST endpoints for match prediction flows; worked with \textbf{Redis} for leaderboard caching to reduce DB load during peak traffic.
+      \item Integrated a \textbf{third-party WebSocket API} to consume real-time match scores and deliver live updates to Fanzone users during live events.
+      \item Built a \textbf{JMeter}-based performance testing framework to simulate concurrent user traffic and benchmark API throughput and system scalability.
+    \resumeItemListEnd
+
+  \resumeSubheading{Samsung R\&D}{Feb 2025 -- May 2025}
+    {Backend Developer Intern}{Noida, India}
+    \resumeItemListStart
+      \item Built and maintained \textbf{Flask} REST APIs for the \textbf{Smart Monitoring System}, a web app for real-time alarm tracking in Samsung TV Plus.
+      \item Used \textbf{AWS SQS} for event queuing and \textbf{Redis} for caching to enhance system performance.
+      \item Implemented a WebSocket-based \textbf{Pub/Sub model} to stream live alarms and fetch historical data from \textbf{SQL (RDS)}.
+      \item Enhanced API functionality to support \textbf{pagination}, \textbf{multi-filtering}, and \textbf{multi-page navigation}.
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-2pt}
+
+%-----------PROJECTS-----------------
+\section{Personal Projects}
+\resumeSubHeadingListStart
+
+  \item\textbf{SmartCart: Full-Stack eCommerce Application}\lnk{https://github.com/k-sudhanshu/eCommerce_App-}
+  \resumeItemListStart
+    \item Developed a full-stack eCommerce site using \textbf{Flask} REST APIs, \textbf{MySQL}, and React.js.
+    \item Implemented secure \textbf{JWT} authentication with password hashing.
+    \item Built reusable APIs for products, cart, and orders; managed user, product, order, and pricing data with real-time updates.
+  \resumeItemListEnd
+
+  \item\textbf{Sorting Visualizer}\lnk{https://k-sudhanshu.github.io/Project-SORTING-VISUALIZER/}
+  \resumeItemListStart
+    \item Developed a Sorting Algorithm Visualization Tool using HTML, CSS, and JavaScript.
+    \item Implemented color-coded steps to \textbf{represent default, comparing, incorrect}, and \textbf{correct positions}.
+    \item Added controls for \textbf{adjustable visualization speed, data size}, and \textbf{random data generation}.
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+\vspace{-2pt}
+
+%-----------EDUCATION-----------------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {GL Bajaj Institute of Technology and Management}{2021 -- 2025}
+    {B.Tech in Computer Science Engineering \ \ \textbf{GPA: 8.13 / 10.0}}{Greater Noida, India}
+\resumeSubHeadingListEnd
+
+\vspace{-2pt}
+
+%-----------ACHIEVEMENTS-----------------
+\section{Achievements}
+\vspace{3pt}
+\begin{itemize}[leftmargin=0.18in,topsep=0pt,itemsep=-1pt,label={\small\textcolor{accent}{$\bullet$}}]
+  \item LeetCode highest rating \textbf{1925}\clnk{https://leetcode.com/kumarsudhanshu596/}
+  \item \textbf{3 Star} on CodeChef, highest rating \textbf{1697}\clnk{https://www.codechef.com/users/sudhanshu3010}
+  \item Global Rank \textbf{151} in CodeChef Starters 124 (Division 3)
+  \item Global Rank \textbf{1478} in Round 1 of TCS CodeVita 11 (2024) out of \textbf{444k+} participants
+  \item \textbf{6 Star} on HackerRank in Problem Solving (DSA)\clnk{https://www.hackerrank.com/profile/kumarsudhanshu51}
+\end{itemize}
+
+\vspace{-2pt}
+
+%-----------EXTRA CURRICULAR-----------------
+\section{Extra Curricular}
+\vspace{3pt}
+\begin{itemize}[leftmargin=0.18in,topsep=0pt,itemsep=-1pt,label={\small\textcolor{accent}{$\bullet$}}]
+  \item \textbf{Business Blaster}\clnk{https://drive.google.com/file/d/1ShadPs-JVeuKAf2Z2DgvyrQ6gtl7-5q5/view} — Coach in Delhi Government's Business Blasters entrepreneurship program.
+  \item \textbf{Science Congress} — State Level 24th Science Congress as \textbf{District Representative}.
+\end{itemize}
+
+\end{document}

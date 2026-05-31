@@ -1,0 +1,57 @@
+[
+  {
+    "id": "leetcode",
+    "platform": "LeetCode",
+    "metric": "1925",
+    "label": "Max Rating",
+    "sublabel": "Top competitive programmer",
+    "link": "https://leetcode.com/kumarsudhanshu596/",
+    "color": "#FFA116",
+    "icon": "trophy",
+    "badge": "Knight"
+  },
+  {
+    "id": "codechef",
+    "platform": "CodeChef",
+    "metric": "1697",
+    "label": "Max Rating",
+    "sublabel": "3★ Rated Coder",
+    "link": "https://www.codechef.com/users/sudhanshu3010",
+    "color": "#7B7BFF",
+    "icon": "star",
+    "badge": "3★"
+  },
+  {
+    "id": "codechef-rank",
+    "platform": "CodeChef S124",
+    "metric": "151",
+    "label": "Global Rank",
+    "sublabel": "Starters 124 contest",
+    "link": "https://www.codechef.com/users/sudhanshu3010",
+    "color": "#00FF87",
+    "icon": "medal",
+    "badge": "Top 0.1%"
+  },
+  {
+    "id": "hackerrank",
+    "platform": "HackerRank",
+    "metric": "6★",
+    "label": "Problem Solving",
+    "sublabel": "Highest badge tier",
+    "link": "https://www.hackerrank.com/profile/kumarsudhanshu51",
+    "color": "#00EA64",
+    "icon": "award",
+    "badge": "Gold"
+  },
+  {
+    "id": "codevita",
+    "platform": "TCS CodeVita 11",
+    "metric": "1478",
+    "label": "Global Rank",
+    "sublabel": "444,000+ participants · 2024",
+    "link": "#",
+    "color": "#FF6B6B",
+    "icon": "globe",
+    "badge": "Top 0.3%"
+  }
+]

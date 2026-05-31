@@ -1,0 +1,31 @@
+{
+  "languages": [
+    { "name": "Python", "level": 95 },
+    { "name": "C++", "level": 88 },
+    { "name": "C", "level": 80 },
+    { "name": "SQL", "level": 85 },
+    { "name": "JavaScript", "level": 70 }
+  ],
+  "backend": [
+    { "name": "FastAPI", "usedAt": ["Paytm"] },
+    { "name": "Flask", "usedAt": ["Samsung R&D", "SmartCart"] },
+    { "name": "REST APIs", "usedAt": ["Paytm", "Samsung R&D"] },
+    { "name": "WebSockets", "usedAt": ["Paytm", "Samsung R&D"] },
+    { "name": "JWT Auth", "usedAt": ["Paytm", "SmartCart"] },
+    { "name": "Async Programming", "usedAt": ["Paytm"] }
+  ],
+  "cloud": [
+    { "name": "AWS EC2", "usedAt": ["Samsung R&D"] },
+    { "name": "AWS S3", "usedAt": ["Paytm", "Samsung R&D"] },
+    { "name": "AWS SQS", "usedAt": ["Samsung R&D"] },
+    { "name": "AWS RDS", "usedAt": ["Samsung R&D"] },
+    { "name": "Docker", "usedAt": [] },
+    { "name": "Git", "usedAt": ["Paytm", "Samsung R&D"] }
+  ],
+  "databases": [
+    { "name": "PostgreSQL", "usedAt": ["Paytm", "Samsung R&D"] },
+    { "name": "MySQL", "usedAt": ["SmartCart"] },
+    { "name": "Redis", "usedAt": ["Paytm", "Samsung R&D"] },
+    { "name": "Query Optimization", "usedAt": ["Paytm"] }
+  ]
+}
